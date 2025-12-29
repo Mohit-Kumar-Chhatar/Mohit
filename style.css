@@ -1,0 +1,72 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    background: linear-gradient(90deg, rgb(173, 187, 167),rgb(118, 216, 213));
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+#header{
+    background: linear-gradient(90deg, rgb(0, 255, 221), rgb(180, 15, 15));
+    position: sticky;
+    top: 0;
+    height: 70px;
+}
+
+#nav ,ul{
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+li{
+   display: flex;
+   justify-content: space-between ; 
+}
+a{
+    text-decoration: none;
+}
+
+#img1{
+    display: flex;
+    height: 250px;
+    width: 250px;
+    border-radius: 100%;
+    box-shadow: 0px 1px 50px rgb(41, 26, 37);
+    background-size: cover;
+    box-sizing: border-box;
+    border: 15px rgb(0, 255, 221);
+    justify-content: center;
+    justify-self: center;
+    justify-items: center;
+    margin: 25px;
+    
+
+
+}
+#bio{
+
+    text-align: center;
+
+}
+
+.div{
+    display: block;
+    background-color: rgb(210, 233, 236);
+    padding: 50px;
+    height: 35vh;
+    margin: 10px;
+    border-radius: 30px;
+    box-shadow: 0px 1px 20px black;
+    
+}
+
+.div:hover{
+    background: rgb(227, 221, 221);
+    box-shadow: 0px 1px 20px rgb(92, 113, 22);
+}
+footer{
+    background: linear-gradient(90deg, rgb(57, 57, 63) ) ;
+    text-align: center;
+    color: white;
+    margin: 10px;
+}
